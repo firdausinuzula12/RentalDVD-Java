@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Jaspersoft Studio version last-->
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="laporan_pinjam" pageWidth="842" pageHeight="595" orientation="Landscape" columnWidth="802" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="57fb57f3-a91f-4979-958b-caf64bd5604a">
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="PraktikumJAVA"/>
+	<queryString>
+		<![CDATA[SELECT*FROM view_pinjam]]>
+	</queryString>
+	<field name="IDPinjam" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="IDAnggota" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="nama" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="KodeFilm" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="judul" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="tgl_pinjam" class="java.sql.Date">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="tgl_kembali" class="java.sql.Date">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="status" class="java.lang.Boolean">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="keterangan" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="denda" class="java.lang.Integer">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<group name="IDPinjam">
+		<groupExpression><![CDATA[$F{IDPinjam}]]></groupExpression>
+	</group>
+	<group name="IDAnggota">
+		<groupExpression><![CDATA[$F{IDAnggota}]]></groupExpression>
+	</group>
+	<group name="nama">
+		<groupExpression><![CDATA[$F{nama}]]></groupExpression>
+	</group>
+	<group name="KodeFilm">
+		<groupExpression><![CDATA[$F{KodeFilm}]]></groupExpression>
+	</group>
+	<group name="judul">
+		<groupExpression><![CDATA[$F{judul}]]></groupExpression>
+	</group>
+	<group name="tgl_pinjam">
+		<groupExpression><![CDATA[$F{tgl_pinjam}]]></groupExpression>
+	</group>
+	<group name="tgl_kembali">
+		<groupExpression><![CDATA[$F{tgl_kembali}]]></groupExpression>
+	</group>
+	<group name="status">
+		<groupExpression><![CDATA[$F{status}]]></groupExpression>
+	</group>
+	<group name="keterangan">
+		<groupExpression><![CDATA[$F{keterangan}]]></groupExpression>
+	</group>
+	<group name="denda">
+		<groupExpression><![CDATA[$F{denda}]]></groupExpression>
+	</group>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="79" splitType="Stretch">
+			<staticText>
+				<reportElement x="200" y="24" width="320" height="30" uuid="cf6733fb-849c-442b-8bc1-55ccbf4383c4">
+					<property name="local_mesure_unitheight" value="pixel"/>
+					<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				</reportElement>
+				<textElement>
+					<font fontName="SansSerif" size="20" isBold="true"/>
+				</textElement>
+				<text><![CDATA[LAPORAN VIEW DETAIL PINJAM]]></text>
+			</staticText>
+		</band>
+	</title>
+	<pageHeader>
+		<band height="35" splitType="Stretch"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="20" splitType="Stretch">
+			<property name="local_mesure_unitheight" value="pixel"/>
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			<staticText>
+				<reportElement stretchType="RelativeToBandHeight" x="80" y="0" width="70" height="20" uuid="66d66e4c-be94-4412-afaf-c33290cb1adb"/>
+				<box topPadding="2" leftPadding="3" bottomPadding="1" rightPadding="1">
+					<topPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<text><![CDATA[IDAnggota]]></text>
+			</staticText>
+			<staticText>
+				<reportElement stretchType="RelativeToBandHeight" x="20" y="0" width="60" height="20" uuid="390d9303-e926-41e7-b039-32b3e11601ff"/>
+				<box topPadding="2" leftPadding="3" bottomPadding="1" rightPadding="1">
+					<topPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<text><![CDATA[IDPinjam]]></text>
+			</staticText>
+			<staticText>
+				<reportElement stretchType="RelativeToBandHeight" x="150" y="0" width="100" height="20" uuid="5398b338-4074-4dad-9edf-eab43c2940c0"/>
+				<box topPadding="2" leftPadding="3" bottomPadding="1" rightPadding="1">
+					<topPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<text><![CDATA[nama]]></text>
+			</staticText>
+			<staticText>
+				<reportElement stretchType="RelativeToBandHeight" x="250" y="0" width="70" height="20" uuid="6c7c6fe3-5fb8-435d-a18f-58a3f246f4f0"/>
+				<box topPadding="2" leftPadding="3" bottomPadding="1" rightPadding="1">
+					<topPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<text><![CDATA[KodeFilm]]></text>
+			</staticText>
+			<staticText>
+				<reportElement stretchType="RelativeToBandHeight" x="320" y="0" width="100" height="20" uuid="54487b1e-9589-4f42-963b-f8478267710a"/>
+				<box topPadding="2" leftPadding="3" bottomPadding="1" rightPadding="1">
+					<topPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<text><![CDATA[judul]]></text>
+			</staticText>
+			<staticText>
+				<reportElement stretchType="RelativeToBandHeight" x="420" y="0" width="90" height="20" uuid="3dcf4f6f-0d39-4505-b4fb-f0db435c41a0"/>
+				<box topPadding="2" leftPadding="3" bottomPadding="1" rightPadding="1">
+					<topPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textElement>
+					<font fontName="MS UI Gothic"/>
+				</textElement>
+				<text><![CDATA[tgl_pinjam]]></text>
+			</staticText>
+			<staticText>
+				<reportElement stretchType="RelativeToBandHeight" x="510" y="0" width="90" height="20" uuid="8cee953e-1dc9-4da4-9c62-91ca7e164b09"/>
+				<box topPadding="2" leftPadding="3" bottomPadding="1" rightPadding="1">
+					<topPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<text><![CDATA[tgl_kembali]]></text>
+			</staticText>
+			<staticText>
+				<reportElement stretchType="RelativeToBandHeight" x="600" y="0" width="60" height="20" uuid="dbbe5efb-6efc-45d8-9647-79491de0cf98"/>
+				<box topPadding="2" leftPadding="3" bottomPadding="1" rightPadding="1">
+					<topPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<text><![CDATA[keterangan]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="20" splitType="Stretch">
+			<property name="local_mesure_unitheight" value="pixel"/>
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			<textField>
+				<reportElement stretchType="RelativeToBandHeight" x="80" y="0" width="70" height="20" uuid="5860efb2-8de5-4827-bde1-58ad610fe9f9"/>
+				<box topPadding="2" leftPadding="3" bottomPadding="1" rightPadding="1">
+					<topPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textFieldExpression><![CDATA[$F{IDAnggota}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement stretchType="RelativeToBandHeight" x="20" y="0" width="60" height="20" uuid="16660ba5-c758-4bb5-be76-d3b1b11a45c6"/>
+				<box topPadding="2" leftPadding="3" bottomPadding="1" rightPadding="1">
+					<topPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textFieldExpression><![CDATA[$F{IDPinjam}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement stretchType="RelativeToBandHeight" x="150" y="0" width="100" height="20" uuid="feac20db-7f27-45e4-b583-0c75bf06b996"/>
+				<box topPadding="2" leftPadding="3" bottomPadding="1" rightPadding="1">
+					<topPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textFieldExpression><![CDATA[$F{nama}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement stretchType="RelativeToBandHeight" x="250" y="0" width="70" height="20" uuid="9e60a55c-b41a-4d33-8fc8-80eb344bad10"/>
+				<box topPadding="2" leftPadding="3" bottomPadding="1" rightPadding="1">
+					<topPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textFieldExpression><![CDATA[$F{KodeFilm}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement stretchType="RelativeToBandHeight" x="320" y="0" width="100" height="20" uuid="d7cc63b9-5266-4d63-bb6a-a1a0e2ab6662"/>
+				<box topPadding="2" leftPadding="3" bottomPadding="1" rightPadding="1">
+					<topPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textFieldExpression><![CDATA[$F{judul}]]></textFieldExpression>
+			</textField>
+			<textField evaluationTime="Report" pattern="M/d/yy">
+				<reportElement positionType="FixRelativeToBottom" stretchType="RelativeToBandHeight" x="420" y="0" width="90" height="20" uuid="082c69d4-ff68-46c9-9c2a-1eae8ac034c5"/>
+				<box topPadding="2" leftPadding="3" bottomPadding="1" rightPadding="1">
+					<topPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textFieldExpression><![CDATA[$F{tgl_pinjam}]]></textFieldExpression>
+			</textField>
+			<textField pattern="M/d/yy">
+				<reportElement stretchType="RelativeToBandHeight" x="510" y="0" width="90" height="20" uuid="91bea44b-6120-4eab-9c9a-86ac07f35c67"/>
+				<box topPadding="2" leftPadding="3" bottomPadding="1" rightPadding="1">
+					<topPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textFieldExpression><![CDATA[$F{tgl_kembali}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement stretchType="RelativeToBandHeight" x="600" y="0" width="60" height="20" uuid="2dbbea07-454e-4a40-8780-82680804594b"/>
+				<box topPadding="2" leftPadding="3" bottomPadding="1" rightPadding="1">
+					<topPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+					<leftPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+					<bottomPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+					<rightPen lineWidth="1.1" lineStyle="Solid" lineColor="#000000"/>
+				</box>
+				<textFieldExpression><![CDATA[$F{keterangan}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="45" splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="9" splitType="Stretch"/>
+	</pageFooter>
+	<summary>
+		<band height="42" splitType="Stretch"/>
+	</summary>
+</jasperReport>
